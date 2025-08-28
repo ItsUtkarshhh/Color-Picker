@@ -58,11 +58,10 @@ function resetAll() {
     popup.classList.add('show');
     setTimeout(() => {
         popup.classList.remove('show');
-    }, 1500);
+    }, 2000);
 }
 
 resetbtn.addEventListener('click', resetAll);
-
 
 // Copy color Button Interaction!
 function copyColor() {
